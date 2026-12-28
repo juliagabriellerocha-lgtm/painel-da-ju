@@ -21,7 +21,14 @@ Dois produtos, um repositório:
 3. `python3 /home/claude/lunora/make_lunora.py` → gera `index.html` e `demo.html` sem nenhum dado pessoal (o script para se achar nomes/dados da Ju).
 4. Copie de volta para `lunora/`, commit e push; publique `demo.html` no artefato de demonstração (com os arquivos config.js, demo.js, manifest e ícones).
 
+## Meu ano e painel do corpo (28/12/2026)
+- Código em `src/ano.js` + `src/ano.css`, o mesmo nas duas versões; os dados ficam em `state.ju.vida`.
+- Ainda não passa pelo `make_lunora.py`: ao gerar de novo, reaplique `ano.js` antes de `function shellStart` e `ano.css` antes do fim dos estilos, com as rotas novas em `titles`, `fn` e `sub`.
+- `lunora/index.html` e `lunora/demo.html` vieram do artefato de demonstração, que estava mais novo que o repositório.
+- O artefato da Lunora da Ju tem textos pessoais: não copie ele para este repositório.
+
 ## Regra
+- Toda melhoria vai para todas as frentes: artefato da Ju, demonstração, página de vendas, este repositório e Lovable.
 - Recurso novo da Lunora também vai para a Lunora da Ju (ver `tools/artefato/apply_smart.py` como exemplo).
 - Dados da Ju nunca entram na Lunora de venda.
 - `lunora/config.js` recebe a URL e a chave anon do Supabase da Lunora quando o projeto existir.

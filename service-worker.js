@@ -1,6 +1,6 @@
 "use strict";
 
-const CACHE_NAME = "painel-da-ju-v26";
+const CACHE_NAME = "painel-da-ju-v27";
 const APP_SHELL = [
   "./",
   "./index.html",
